@@ -1,0 +1,11 @@
+title = "Cloud Native Security Lab"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "lab-demo-token"
+description = "Detect simulated lab credentials"
+regex = '''LAB_DEMO_TOKEN=([a-f0-9]{32})'''
+secretGroup = 1
+keywords = ["LAB_DEMO_TOKEN"]
