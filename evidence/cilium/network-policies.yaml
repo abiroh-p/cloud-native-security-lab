@@ -1,0 +1,49 @@
+apiVersion: v1
+items:
+- apiVersion: networking.k8s.io/v1
+  kind: NetworkPolicy
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"networking.k8s.io/v1","kind":"NetworkPolicy","metadata":{"annotations":{},"name":"allow-client-to-server","namespace":"network-lab"},"spec":{"ingress":[{"from":[{"podSelector":{"matchLabels":{"app":"client"}}}],"ports":[{"port":8080,"protocol":"TCP"}]}],"podSelector":{"matchLabels":{"app":"server"}},"policyTypes":["Ingress"]}}
+    creationTimestamp: "2026-12-18T00:50:04Z"
+    generation: 1
+    name: allow-client-to-server
+    namespace: network-lab
+    resourceVersion: "6482"
+    uid: dae7356c-90a9-4580-9c10-f9a1d93a4c03
+  spec:
+    ingress:
+    - from:
+      - podSelector:
+          matchLabels:
+            app: client
+      ports:
+      - port: 8080
+        protocol: TCP
+    podSelector:
+      matchLabels:
+        app: server
+    policyTypes:
+    - Ingress
+- apiVersion: networking.k8s.io/v1
+  kind: NetworkPolicy
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"networking.k8s.io/v1","kind":"NetworkPolicy","metadata":{"annotations":{},"name":"deny-server-ingress","namespace":"network-lab"},"spec":{"ingress":[],"podSelector":{"matchLabels":{"app":"server"}},"policyTypes":["Ingress"]}}
+    creationTimestamp: "2026-12-18T00:48:07Z"
+    generation: 1
+    name: deny-server-ingress
+    namespace: network-lab
+    resourceVersion: "6248"
+    uid: 5b2e4e15-69ce-4012-9c9e-699def71327c
+  spec:
+    podSelector:
+      matchLabels:
+        app: server
+    policyTypes:
+    - Ingress
+kind: List
+metadata:
+  resourceVersion: ""

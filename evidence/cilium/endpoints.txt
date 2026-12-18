@@ -1,0 +1,4 @@
+NAME                  SECURITY IDENTITY   ENDPOINT STATE   IPV4           IPV6
+client                2870                ready            10.244.0.4     
+server                25487               ready            10.244.1.226   
+unauthorized-client   16066               ready            10.244.1.233   

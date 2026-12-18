@@ -1,0 +1,18 @@
+NAMESPACE            NAME                                                 READY   STATUS    RESTARTS      AGE   IP             NODE                         NOMINATED NODE   READINESS GATES
+kube-system          cilium-envoy-2g9fp                                   1/1     Running   0             51m   172.18.0.2     security-lab-worker          <none>           <none>
+kube-system          cilium-envoy-mr8vv                                   1/1     Running   0             51m   172.18.0.3     security-lab-control-plane   <none>           <none>
+kube-system          cilium-fxt6q                                         1/1     Running   0             51m   172.18.0.2     security-lab-worker          <none>           <none>
+kube-system          cilium-kzm9g                                         1/1     Running   0             51m   172.18.0.3     security-lab-control-plane   <none>           <none>
+kube-system          cilium-operator-6f4dcb6cf5-phf8m                     1/1     Running   0             51m   172.18.0.2     security-lab-worker          <none>           <none>
+kube-system          coredns-589f44dc88-d2rrl                             1/1     Running   0             69m   10.244.1.141   security-lab-worker          <none>           <none>
+kube-system          coredns-589f44dc88-xkl9d                             1/1     Running   0             69m   10.244.1.72    security-lab-worker          <none>           <none>
+kube-system          etcd-security-lab-control-plane                      1/1     Running   0             69m   172.18.0.3     security-lab-control-plane   <none>           <none>
+kube-system          kube-apiserver-security-lab-control-plane            1/1     Running   0             69m   172.18.0.3     security-lab-control-plane   <none>           <none>
+kube-system          kube-controller-manager-security-lab-control-plane   1/1     Running   0             69m   172.18.0.3     security-lab-control-plane   <none>           <none>
+kube-system          kube-proxy-8vwmw                                     1/1     Running   0             69m   172.18.0.2     security-lab-worker          <none>           <none>
+kube-system          kube-proxy-cbk4v                                     1/1     Running   0             69m   172.18.0.3     security-lab-control-plane   <none>           <none>
+kube-system          kube-scheduler-security-lab-control-plane            1/1     Running   1 (50m ago)   69m   172.18.0.3     security-lab-control-plane   <none>           <none>
+local-path-storage   local-path-provisioner-56c4685b7c-qd695              1/1     Running   0             69m   10.244.1.19    security-lab-worker          <none>           <none>
+network-lab          client                                               1/1     Running   0             31m   10.244.0.4     security-lab-control-plane   <none>           <none>
+network-lab          server                                               1/1     Running   0             31m   10.244.1.226   security-lab-worker          <none>           <none>
+network-lab          unauthorized-client                                  1/1     Running   0             16m   10.244.1.233   security-lab-worker          <none>           <none>
